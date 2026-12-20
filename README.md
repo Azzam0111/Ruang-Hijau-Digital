@@ -16,3 +16,7 @@
 * Pelajar dan teman sekolah
 * Keluarga di rumah
 * Masyarakat umum
+##
+### Konsep dan Presentasi Proyek
+Untuk melihat rancangan konsep lengkap serta alur pengerjaan proyek ini, silakan buka slide presentasi berikut:
+* [Lihat Presentasi Konsep Ruang Hijau Digital (Canva)]((https://canva.link/uofwrz86cq3pig4))
